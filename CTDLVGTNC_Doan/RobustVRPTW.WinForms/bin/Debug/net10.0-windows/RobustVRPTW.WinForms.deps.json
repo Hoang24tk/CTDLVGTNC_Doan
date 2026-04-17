@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "RobustVRPTW.WinForms/1.0.0": {
+        "dependencies": {
+          "RobustVRPTW": "1.0.0"
+        },
+        "runtime": {
+          "RobustVRPTW.WinForms.dll": {}
+        }
+      },
+      "RobustVRPTW/1.0.0": {
+        "runtime": {
+          "RobustVRPTW.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RobustVRPTW.WinForms/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RobustVRPTW/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

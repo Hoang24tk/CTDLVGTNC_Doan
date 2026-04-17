@@ -1,0 +1,11 @@
+D:\CTDLVGTNC_Doan\RobustVRPTW\obj\Debug\net10.0\RobustVRPTW.GeneratedMSBuildEditorConfig.editorconfig
+D:\CTDLVGTNC_Doan\RobustVRPTW\obj\Debug\net10.0\RobustVRPTW.AssemblyInfoInputs.cache
+D:\CTDLVGTNC_Doan\RobustVRPTW\obj\Debug\net10.0\RobustVRPTW.AssemblyInfo.cs
+D:\CTDLVGTNC_Doan\RobustVRPTW\obj\Debug\net10.0\RobustVRPTW.csproj.CoreCompileInputs.cache
+D:\CTDLVGTNC_Doan\RobustVRPTW\bin\Debug\net10.0\RobustVRPTW.deps.json
+D:\CTDLVGTNC_Doan\RobustVRPTW\bin\Debug\net10.0\RobustVRPTW.dll
+D:\CTDLVGTNC_Doan\RobustVRPTW\bin\Debug\net10.0\RobustVRPTW.pdb
+D:\CTDLVGTNC_Doan\RobustVRPTW\obj\Debug\net10.0\RobustVRPTW.dll
+D:\CTDLVGTNC_Doan\RobustVRPTW\obj\Debug\net10.0\refint\RobustVRPTW.dll
+D:\CTDLVGTNC_Doan\RobustVRPTW\obj\Debug\net10.0\RobustVRPTW.pdb
+D:\CTDLVGTNC_Doan\RobustVRPTW\obj\Debug\net10.0\ref\RobustVRPTW.dll
